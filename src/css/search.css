@@ -1,0 +1,28 @@
+.search-input-wrapper {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--color-neutral-300);
+  border-radius: 1rem;
+  padding: 10px 21px 10px 16px;
+  width: 310px;
+  color: var(---color-neutral-900);
+}
+
+.search-icon {
+  color: var(--color-neutral-600);
+  font-size: 1.6rem; /* ikonka kattaligi */
+  user-select: none; /* ikonka tanlanmasin */
+}
+
+.search-input-wrapper input {
+  border: none;
+  outline: none;
+  flex-grow: 1; /* input maksimal kenglikni egallaydi */
+  font-size: var(--font-size-preset-5);
+  padding: 16px 12px;
+  background-color: transparent;
+  color: var(--color-neutral-900);
+}
+.search-input-wrapper:hover {
+  border: 1px solid var(--color-neutral-900);
+}
